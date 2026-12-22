@@ -86,6 +86,15 @@ export const projects: Project[] = [
     href: "https://bead.forpono.com",
   },
   {
+    slug: "website-evaluator",
+    name: "Website Evaluator",
+    pillar: "Development",
+    status: "live",
+    summary: "A website evaluation, start to finish, on a sample bakery.",
+    detail: "The run, the before and after, the action plan and where the time goes.",
+    href: "https://evaluator.forpono.com",
+  },
+  {
     slug: "risk-analytics",
     name: "Risk Analytics",
     pillar: "Development",
